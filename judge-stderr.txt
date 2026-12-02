@@ -1,0 +1,7 @@
+candidate 0: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
+candidate 1: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
+candidate 2: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
+candidate 3: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
+candidate 4: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
+
+Recommended winner (score 71/100): Vampire, eternity has one recurring appointment with death: sunrise. SPF 50+ cancels it—buy the tube, keep the centuries, skip the ashes.
